@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Comandi Nexus: sintassi, esempi e flussi di funzionamento."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>Jentastic / Nexus - Guida ai comandi</title>
+    <style>
+      /* GUIDE_STYLES */
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Vai al contenuto</a>
+    <aside class="sidebar" id="sidebar" aria-label="Navigazione guida">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">N</div>
+        <div>
+          <div class="brand-title">Jentastic / Nexus</div>
+          <small>Guida ai comandi</small>
+        </div>
+      </div>
+      <nav class="nav-main" id="nav-main" aria-label="Viste principali"></nav>
+      <nav
+        class="sidebar-nav"
+        id="sidebar-nav"
+        aria-label="Aree funzionali"
+      ></nav>
+      <div class="side-foot">
+        <b>Guida locale</b><br />Reference: 8d66ce8c4f48
+      </div>
+    </aside>
+    <button
+      type="button"
+      class="nav-overlay"
+      id="nav-overlay"
+      aria-label="Chiudi navigazione"
+    ></button>
+    <div class="app">
+      <header class="topbar">
+        <button
+          class="icon-button mobile-menu"
+          id="menu-toggle"
+          type="button"
+          aria-label="Apri navigazione"
+          aria-controls="sidebar"
+          aria-expanded="false"
+        ></button>
+        <div class="search-wrap">
+          <span id="search-icon"></span
+          ><label for="search" class="sr-only"
+            >Cerca comandi, alias e funzioni</label
+          ><input
+            type="search"
+            id="search"
+            placeholder="Cerca comandi, alias o funzioni…"
+            autocomplete="off"
+            spellcheck="false"
+          /><span class="search-hint">Ctrl K</span>
+        </div>
+        <div class="top-spacer"></div>
+        <span class="offline" id="offline-label"></span>
+        <button
+          class="icon-button"
+          id="theme-toggle"
+          type="button"
+          aria-label="Cambia tema"
+        ></button>
+      </header>
+      <main class="content" id="main" tabindex="-1"></main>
+    </div>
+    <dialog class="dialog" id="command-dialog" aria-labelledby="dialog-title">
+      <div id="dialog-content"></div>
+    </dialog>
+
+    <noscript
+      ><div class="noscript">
+        La guida richiede JavaScript per ricerca, schede e diagrammi.
+      </div></noscript
+    >
+    <script type="application/json" id="guide-data">
+      "__GUIDE_DATA__"
+    </script>
+    <script>
+      // GUIDE_SCRIPTS
+    </script>
+  </body>
+</html>
